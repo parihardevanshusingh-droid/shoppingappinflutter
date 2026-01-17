@@ -1,0 +1,122 @@
+1. User Registeration :  http://tutorials.codebetter.in:7084/auth/save
+
+	Method : Post
+	Request Data  : JSON 
+	Data : 
+	{
+	    "name" : "Vikas Patil" , "phone" : "7878787854" , 
+	    "email" : "vikas@gmail.com" , "password" : "12345", 
+	    "gender" : "male"
+	}
+	
+2. User Login :  http://tutorials.codebetter.in:7084/auth/login
+
+	Method : Post
+	Request Data  : JSON 
+	Data : 
+	{	   
+	    "email" : "vikas@gmail.com" , "password" : "12345"	   
+	}
+	
+3. User List :  http://tutorials.codebetter.in:7084/api/user/list
+
+	Method : Get
+	Headers : JWT Token
+	Request Data  : No 
+	Data : No
+	
+4. User Update :  http://tutorials.codebetter.in:7084/api/user/update
+
+	Method : Put
+	Headers : JWT Token
+	Request Data  : JSON
+	Data : 
+	{
+ 	   "name" : "Meena Sharma" , "phone" : "9787867599"
+	}
+	
+5. User Change Password :  http://tutorials.codebetter.in:7084/api/user/changepassword
+
+	Method : Put
+	Headers : JWT Token
+	Request Data  : JSON
+	Data : 
+	{
+ 	   "old_password" : "12345" , "new_password" : "54321"
+	}
+
+6.  Login User Info :  http://tutorials.codebetter.in:7084/api/user/me
+
+	Method : Get
+	Headers : JWT Token
+	
+7. User Upload Pic :  http://tutorials.codebetter.in:7084/api/user/uploadpic
+
+	Method : Put
+	Headers : JWT Token
+	Request Data  : Form Data
+	Data : image 
+	
+8. User Post Save :  http://tutorials.codebetter.in:7084/api/post/save
+
+	Method : Post
+	Headers : JWT Token
+	
+	If No Media
+		Request Data  : JSON
+		Data : {
+			message : "alsdhlaksdlk"
+		}
+		
+	If Media File	
+		Request Data  : Form Data
+		Data : image , message
+	
+9. Post List :  http://tutorials.codebetter.in:7084/api/post/list
+
+	Method : Get
+	Headers : JWT Token
+	Request Data  : No
+	Data : No
+
+	
+10. Specific User Post List :  http://tutorials.codebetter.in:7084/api/post/userpost/1
+
+	Method : Get
+	Headers : JWT Token
+	Request Data  : No
+	Data : No
+	
+11. Login User Post List :  http://tutorials.codebetter.in:7084/api/post/mypost
+
+	Method : Get
+	Headers : JWT Token
+	Request Data  : No
+	Data : No
+	
+12. Comment Save :  http://tutorials.codebetter.in:7084/api/comment/save
+
+	Method : Post
+	Headers : JWT Token
+	Request Data  : JSON
+	Data : 
+	{
+ 	   "comment" : "good" , "post": 2
+	}
+
+13. Message Send :  http://tutorials.codebetter.in:7084/api/user/msg/send
+
+	Method : Post
+	Headers : JWT Token
+	Request Data  : JSON
+	Data : 
+	{
+	"receiverId" : 12, "msg" : "Bye"
+	}
+
+14. Specific User Message :  http://tutorials.codebetter.in:7084/api/user/msg/get/2
+
+	Method : Get
+	Headers : JWT Token
+	Request Data  : No
+	Data : No

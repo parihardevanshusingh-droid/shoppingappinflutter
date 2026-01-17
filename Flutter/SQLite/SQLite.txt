@@ -1,0 +1,43 @@
+In Mobile App : Storage => Shared Preferences 
+                           SQLite 
+                           Real Time Storage (MYSQL,Oracle,MongoDB,etc...) 						   
+
+Shared Preferences : Data Store in the form of key value pair.
+                   : It is minimum Data Storage.
+
+SQLite : It is Offline DataBase.
+       : In-built in Mobile.
+ 	   : Based on SQL Queries.
+	   : Perform All CRUD Operations. (In the form SQL Qeries & built DataBase Functions)
+
+SQL : Structured Query Language.	   
+CRUD => Create(Insert),Reterive(Fetch or View),Update,Delete.	   
+	   
+DataBase : Collection of Tables.
+ Tables : Collection of Row & Columns.   
+   Row : Our Data.
+   Columns :Our Fileds(Entity).
+   
+================================================================
+Project : Expense App 
+     DataBase : expense_db
+        Tables : User
+               : expense
+               : expense Category
+
+Project : User => Registeration/Login 
+               => View Expense/Delete Expense/Update Expense
+               => Add Expense.
+			   
+			   
+
+==============================================================================
+Install  Some Dependencies : flutter pub add sqflite
+                           : flutter pub add path_provider	
+                           : flutter pub add shared_preferences	
+                           : flutter pub add path 						   
+
+Create Some Packages in Our Appliation : pages : Create All UI or Desigining Screens
+                                         model : Create All Entites Files (Variable Declarations Files)
+                                         dao : Perform All CRUD Operations related Files.
+                                         main.dart : Execute Always this Files.										 
